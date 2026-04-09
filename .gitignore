@@ -1,0 +1,7 @@
+__pycache__/
+__marimo__/
+.venv/
+venv/
+.DS_Store
+lab04/final/data/control/
+lab04/final/data/sim/
