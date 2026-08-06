@@ -1,0 +1,9 @@
+marimo>=0.23.3
+numpy
+scipy>=1.17
+matplotlib>=3.10
+pandas
+cvxpy>=1.9
+# Only needed to drive the real Quanser QUBE Servo 3 hardware.
+# All notebooks also run against the included simulator (fake_servo3.py) without it.
+quanser-api
